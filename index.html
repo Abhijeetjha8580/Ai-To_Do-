@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart To-Do — AI Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <div class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+          </svg>
+        </div>
+        <span>SmartDo</span>
+      </div>
+      <div class="header-tag">AI-powered</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Turn your chaos<br><span class="accent">into a plan.</span></h1>
+      <p class="hero-sub">Just type what's on your mind — study DSA, gym, finish assignment — and AI organizes it instantly.</p>
+    </section>
+
+    <!-- INPUT SECTION -->
+    <section class="input-section">
+      <div class="input-wrapper">
+        <textarea id="inputText" placeholder="What's on your plate today? Just list everything..." rows="3"></textarea>
+        <div class="input-footer">
+          <div class="chips">
+            <span class="chip" onclick="fillExample(0)">📚 Study day</span>
+            <span class="chip" onclick="fillExample(1)">💼 Work sprint</span>
+            <span class="chip" onclick="fillExample(2)">🎓 Exam week</span>
+          </div>
+          <button id="genBtn" class="btn-generate" onclick="generateTasks()">
+            <span id="btnText">Generate Plan</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTPUT -->
+    <section id="output" class="output hidden"></section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
