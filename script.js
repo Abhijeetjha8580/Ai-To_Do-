@@ -301,7 +301,7 @@ async function generateTasks() {
     </div>`;
 
   try {
-    const res = await fetch("http://localhost:3000/generate", {
+    const res = await fetch("https://ai-todo-production-544c.up.railway.app/generate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ input })
